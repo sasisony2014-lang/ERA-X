@@ -6,51 +6,98 @@
 }
 
 body {
-    background: linear-gradient(135deg, #071526, #142d45);
+    background: #071526;
     color: white;
     font-family: Arial, sans-serif;
-    text-align: center;
+    overflow-x: hidden;
 }
 
 header {
-    padding: 25px;
-    background: #07101d;
+    text-align: center;
+    padding: 18px;
+    background: #081321;
     border-bottom: 2px solid gold;
 }
 
 header h1 {
     color: gold;
-    font-size: 32px;
+    letter-spacing: 3px;
 }
 
 header p {
-    margin-top: 10px;
-    color: #a9c5df;
+    color: #8daec9;
+    margin-top: 8px;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 15px;
+    background: #12243a;
+    font-size: 17px;
+}
+
+.dashboard b {
+    color: gold;
 }
 
 #game {
-    margin: 70px auto;
-    padding: 40px 20px;
+    width: 100%;
+    min-height: 75vh;
+    padding: 15px;
 }
 
-#game h2 {
-    color: #00eaff;
-    margin-bottom: 20px;
+#city {
+    width: 100%;
+    height: 65vh;
+    min-height: 400px;
+    background: linear-gradient(#102e46, #071526);
+    border: 2px solid #1c7891;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#city canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px;
 }
 
 button {
-    margin-top: 25px;
-    padding: 15px 35px;
-    border: none;
-    border-radius: 10px;
-    background: gold;
-    color: #07101d;
-    font-size: 17px;
+    padding: 13px 22px;
+    border: 1px solid gold;
+    border-radius: 9px;
+    background: #172d43;
+    color: gold;
     font-weight: bold;
     cursor: pointer;
 }
 
 button:hover {
-    background: orange;
-    transform: scale(1.05);
+    background: gold;
+    color: #071526;
+}
+
+@media(max-width: 600px) {
+    .dashboard {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    #city {
+        height: 55vh;
+    }
+
+    button {
+        padding: 12px;
+    }
 }
